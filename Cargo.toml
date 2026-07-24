@@ -1,0 +1,12 @@
+[package]
+name = "zmax-native-uuid"
+version = "0.1.0"
+edition = "2021"
+description = "Insert a random UUIDv4 at the cursor in zmax"
+license = "MIT"
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+zmax-native = { git = "https://github.com/MenkeTechnologies/zmax" }
